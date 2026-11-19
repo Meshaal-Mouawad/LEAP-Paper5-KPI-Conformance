@@ -1,0 +1,243 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=24mm]{geometry}
+\usepackage{amsmath,amssymb,booktabs,tabularx,array,graphicx,longtable}
+\usepackage[round,authoryear]{natbib}
+\usepackage{xurl,hyperref,placeins,caption}
+\hypersetup{colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue,pdftitle={Counting Units, Execution Boundaries, and Documentary Sufficiency in KPI Conformance},pdfauthor={Meshaal Obaid Mouawad}}
+\captionsetup{font=small,labelfont=bf}
+\setlength{\parskip}{4pt}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2em}
+\renewcommand{\arraystretch}{1.12}
+\renewcommand{\topfraction}{.92}
+\renewcommand{\bottomfraction}{.85}
+\renewcommand{\textfraction}{.06}
+\renewcommand{\floatpagefraction}{.8}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\title{Counting Units, Execution Boundaries, and Documentary Sufficiency in KPI Conformance}
+\author{Meshaal Obaid Mouawad\\[3pt]\small Department of Electrical and Computer Engineering, Mississippi State University\\\small Mississippi State, MS 39762, USA\\\small \href{mailto:mm4922@msstate.edu}{mm4922@msstate.edu}\\\small ORCID: \href{https://orcid.org/0000-0002-1152-8324}{0000-0002-1152-8324}}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+Numerical agreement in a key performance indicator is interpretable only when its reference and implementation address the same entity, output identity and execution path. This existing-evidence audit combines archived source witnesses with two independently submitted documentary reference reconstructions. In the archived Four Keys and PVWatts set, thirteen constructed-input observations contain eight numerical agreements and five differences after documentary reconciliation. A matched incident-identity comparison retains a 50\% failure-rate output against a 25\% affected-deployment reference, while restoring an upstream timestamp producer changes a three-hour restoration result to the documented four hours. In a separate cohort of 32 financial-performance and risk metric cases from eight maintained projects, both reviewers supplied concordant numerical point references for eleven cases; all eleven match the recorded native outputs within the supplied tolerances. Both reviewers left twenty references unresolved, and one case retained a different interpretation of documentary sufficiency. These counts characterize the frozen review packets rather than the entirety of each project's documentation. Existing native-execution records further identify 38 null-versus-zero differences among 199 dbt output-identity comparisons, illustrating the limits of reduced scalar replays. Archived survey and meeting evidence is retained with its original observational meaning. The resulting contribution is an inspectable source-conformance and reference-sufficiency record. It establishes specific execution mechanisms and the limits of the available reference evidence without estimating a diagnostic procedure's comparative effectiveness.
+\end{abstract}
+\textbf{Keywords:} key performance indicators; source conformance; numerical reference; query provenance; execution boundary; documentary sufficiency
+
+\section{Introduction}
+A software calculation can produce a repeatable value while measuring a different entity from the one named by its documentation. A second possibility is that the value appears wrong because a test has omitted the operation that produced its input. A third is that the available documentary material does not establish one numerical expectation. These situations require different interpretations even when they initially appear as a disagreement between a formula and a program.
+
+The archived Four Keys case makes the first two situations concrete. In a selected source revision, one affected deployment among four gives a documented change failure rate of 25\%, while a constructed input with two causal change links yields 50\% from the inspected query. A restoration-time panel presents the opposite outcome: direct timestamp injection yields three hours, but including its source input-producing query yields the documented four hours. The task is to locate the counted entity and exercised boundary before interpreting the numerical difference. The original project documentation and earlier issue history are essential to this interpretation \citep{FourKeysLaunch2020,FourKeysIssue351,FourKeysPR352,ref14}.
+
+Provenance and query-debugging research already explains how contributing rows, expressions and intermediate results can be inspected. Measurement-aware analysis already checks the compatibility of arithmetic and aggregation semantics. Consequently, an additional source-linked worksheet does not become a demonstrated improvement merely because it organizes these operations. The evidence reported here instead addresses a narrower question: which conformance conclusions can actually be supported by the existing executions and independently reconstructed references?
+
+This paper consolidates three completed evidence streams. The first is a version-pinned source investigation of Four Keys and photovoltaic output assignments, including an archived identity intervention and producer-boundary comparison. The second is an audit of native library metrics and two returned documentary reconstructions across 32 financial KPI cases. The third consists of archived survey, meeting and software-execution records from Literate Programming for Automated KPI Extraction (LEAP), a source-linked framework for reconstructing KPI definitions and implementation evidence into reviewable documentation \citep{Mouawad2026LEAPZenodo}. Each retains its own question and unit of analysis; the streams are not pooled into one treatment sample.
+
+The study reports three findings. First, archived row-identity and upstream-operation records explain why some numerical differences persist while another disappears. Second, native replay equivalence cannot be assumed after simplifying an expression or its input-producing path. Third, the two returned reference reconstructions agree numerically for eleven of 32 cases, jointly retain uncertainty for twenty, and differ on the sufficiency of the remaining reference. This last result concerns the particular frozen packets presented to the reviewers, not all public documentation of the eight projects. The paper therefore supplies a descriptive, source-specific audit rather than a validated general diagnostic procedure.
+
+\section{Interpretive problem and established capabilities}
+A numerical \emph{reference} specifies the result or set of results permitted by an applicable definition. It can depend on the measured entity, observation eligibility, unit, time window and numerical convention. A \emph{source execution} establishes what a particular implementation did with particular input records. Conformance requires a defensible relationship between them. Repeating an execution cannot, by itself, select the governing definition.
+
+This separation is an instance of the established test-oracle problem: given an input and observed behavior, a basis is needed for judging correctness. \citet{Barr2015Oracle} survey specifications, contracts, derived expectations, metamorphic relations and reviewer judgment as sources of oracle information. The reference reconstruction examined here supplies evidence for that judgment; it is not a new general oracle architecture.
+
+\citet{Haroon2024DeSQL} implement interactive SQL debugging through intermediate query results in scalable execution. Their work includes a join/count motivating example and a user evaluation. \citet{MuellerEngel2022Provenance} connect output cells to contributing inputs and SQL expressions with fine-grained provenance, including bag semantics and aggregation. These capabilities already expose many mechanisms behind a repeated contribution. The present source witnesses do not establish priority for intermediate tracing or join-multiplicity diagnosis.
+
+\citet{Gathani2020Debugging} review database-debugging techniques and interview database users. Their account situates a debugging workflow within actual user practice. A plausible sequence of inspections is consequently distinct from evidence that it improves decisions. \citet{Thanisch2019Measurement} investigate measurement issues in SQL expressions and aggregations using metadata-based checks. Their contribution also precedes any general claim that associating units or grouping meaning with a calculation is new. Summarizability research supplies an older foundation for understanding aggregation over relationships \citep{LenzShoshani1997}.
+
+Literate programming connects executable representations with their explanations \citep{Knuth1984LiterateProgramming}. An earlier source-linked KPI review method organizes documented and implemented representations with evidence and review questions \citep{ref1}. This paper uses that organizational discipline to preserve the inputs and interpretations of concrete witnesses. Its increment is the inspectable existing-record synthesis: the source mechanisms, the observed limits of replay reductions, and the separation between executable behavior and documentary expectations. It does not assert that an unrestricted reviewer could not reproduce the same reasoning.
+
+\section{Materials and secondary-analysis method}
+\subsection{Research questions and evidence units}
+RQ1 asks what the archived source witnesses establish about counting identity and the producer-to-output boundary. RQ2 asks which numerical references the two returned reconstructions jointly specify for the frozen native-library packets. RQ3 asks which older archive records can legitimately support the research setting without being converted into measurements of diagnostic effectiveness.
+
+This is a secondary analysis of existing records. No new source experiment, participant collection or timed comparison was conducted for this synthesis. Table~\ref{tab:units} distinguishes the evidence units. Original source snapshots, observed values, reviewer submissions and unrecorded timing entries were preserved. Derived classifications and summaries were written separately.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Evidence streams and their units. Counts across rows are not a pooled sample.}
+\label{tab:units}
+\begin{tabularx}{\linewidth}{@{}p{.25\linewidth}p{.18\linewidth}Y@{}}
+\toprule
+Record & Unit/count & Meaning in this paper\\
+\midrule
+Four Keys/PVWatts archive & 13 constructed-input observations & Archived numerical witnesses, including conditional interpretations\\
+Matched incident record & 2 executions; one repeats a baseline & Controlled source-mechanism comparison, not two new independent cases\\
+Financial library cohort & 32 metric cases; 8 project families & Native observations and two documentary reference submissions\\
+dbt reduction comparison & 199 output identities in one demonstration dataset & Equivalence of a complete source model and a reduced scalar replay\\
+Paper/online survey records & 47 aggregate responses; 13 online rows, separately & Self-reported interpretation context\\
+Meeting log & 60 meeting episodes & Descriptive workflow context\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Archived source witnesses}
+The inherited source case pins Four Keys at revision \texttt{6cc642e037a9}. PVWatts uses the archived output assignments at revision \texttt{5d7c3e2e8f1}, associated with release 2024.12.12.r0.ssc.298 \citep{ref14,ref15}. Four Keys SQL was adapted to a local query engine in the recorded replay; the original BigQuery service and complete event ingestion were not executed. PVWatts records execute extracted original assignments and unit conversions, not the full photovoltaic simulation. Figure~\ref{fig:workflow} depicts the organization of this archived stream.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.96\linewidth]{figures/Figure_1_Source_Linked_Workflow.pdf}
+\caption{Preserved evidence organization for the archived SQL and C++ source witnesses. Expected and observed behavior have different evidential origins. The diagram records the source-case workflow; it is not an effectiveness result or the backend used by the separate native Python library cohort.}
+\label{fig:workflow}
+\end{figure}
+
+The thirteen observations were retained as measurements while their documentary interpretations were reconciled. The authoritative reconciled table contains eight agreements and five numerical differences. An older summary retains an earlier eight-agreement, four-difference, one-unresolved interpretation. The difference between these summaries is an interpretation stage, not an additional execution or an increase in sample size. The Four Keys deployment-based references were reconciled after output inspection against first-party material; they are not prospective blinded reference labels.
+
+\subsection{Native-library cohort and returned references}
+The separate cohort contains four source-native financial-performance or risk metric cases from each of eight separately maintained repositories. Version identities are in Table~\ref{tab:projects}; full commits, metric entrypoints and source locators are supplied with the analysis. Selection and controlled-input records precede the corresponding native output inspection in the preparation archive. The cohort was not used as the cancelled timed procedure comparison.
+
+\begin{table}[htbp]
+\centering\small
+\caption{Native-library case inventory. Commit prefixes identify pinned source snapshots; each project contributes four metric cases. Shared inputs and related measures prevent interpreting these as 32 independent populations.}
+\label{tab:projects}
+\begin{tabularx}{\linewidth}{@{}p{.21\linewidth}p{.20\linewidth}Y@{}}
+\toprule
+Project & Commit prefix & Selected metric outputs\\
+\midrule
+QuantStats & \texttt{d1a214fb906e} & CAGR, maximum drawdown, Sortino ratio, volatility\\
+ffn & \texttt{ab34c72687b6} & CAGR, maximum drawdown, Sortino ratio, total return\\
+Riskfolio-Lib & \texttt{344b899eb72e} & Historical conditional value at risk, mean absolute deviation, relative maximum drawdown, historical value at risk\\
+PyPortfolioOpt & \texttt{a6638d2e06da} & Annualized volatility, expected return, Sharpe ratio, semideviation\\
+skfolio & \texttt{ba8e39401040} & Maximum drawdown, annualized Sharpe ratio, standard deviation, mean\\
+vectorbt & \texttt{9ac1b697166b} & Maximum drawdown, annualized volatility, total return, Sharpe ratio\\
+empyrical-reloaded & \texttt{f937c0f3ae8e} & Maximum drawdown, Sharpe ratio, annual volatility, annual return\\
+FinQuant & \texttt{55112a9b3d51} & Sortino ratio, value at risk, expected return, downside risk\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The native source packages define the actual preparation/reporting paths \citep{project_quantstats,project_ffn,project_riskfolio,project_pyportfolioopt,project_skfolio,project_vectorbt,project_empyrical,project_finquant}. Original source-example historical prices or allocations were frozen. The supplied context records target assets, equal-weight or source allocation settings, time/data selection, annualization, risk-free inputs and native defaults. Reusing one history across implementations does not create independent underlying market samples.
+
+The existing preparation records contain 32 native baseline computations and 64 controlled-input probes. The probes remove or duplicate the last raw record before the original producer; they are constructed interventions on the frozen input and are not extra authentic observations or additional cases. All arms had been designed to receive the same evidence, but no timed arm responses are analyzed here. This paper uses the retained baseline outputs and the two returned reference submissions, not a hypothetical result of that planned allocation.
+
+The two reviewers, identified as \texttt{REF\_A} and \texttt{REF\_B}, separately reconstructed references from the assigned documentary/input packets. The packets supplied verbatim documentation or API docstring extracts and context, with implementation files, native results and executable examples withheld. Their notes state that they did not consult the other review or native outputs. The records establish the submitted reconstructions; source-construction personnel had separately inspected native outputs during preparation. This is not an operationally instrumented blindness study.
+
+Each submission has the same fifteen-column form and all 32 case IDs. The fields cover applicability, entity and identity, time/eligibility, components, units, allowed output, source spans, uncertainty and timestamps. We retain \texttt{UNRECORDED} rather than substitute file-validation times for analytical duration. Neither submission supplies a complete per-case start/finish duration set, and no timing outcome is calculated.
+
+\subsection{Reference classification and numerical comparison}
+The primary secondary-analysis categories follow the returned \texttt{allowed\_output} fields. A case is \emph{jointly unresolved} when both submissions explicitly retain an unresolved reference. A \emph{different resolution} occurs when one supplies a point interpretation while the other retains uncertainty. The remaining cases have jointly supplied point reconstructions. This operational coding does not create an independently adjudicated label or imply that all underlying semantic assumptions have been verified.
+
+For each jointly supplied point, we parse the submitted numerical value and compare the two values and the existing native observation against the tighter supplied absolute tolerance. These tolerances are $10^{-12}$ or $10^{-10}$. This is a check on the recorded numbers, not a new native execution. The complete text, units, alternative interpretations and source spans remain in the original submissions and the accompanying case table. No full-cohort accuracy, sensitivity, specificity, reliability coefficient or treatment effect is estimated.
+
+\subsection{Use of the older research archive}
+The LEAP master archive was examined before deciding whether an older experiment answered the present question. Three key source hashes---the paper aggregate, archived online workbook and original meeting log---match the identities recorded in the existing study summary. The archived online workbook contains thirteen response rows; their recorded frequency cells match the existing extraction. This review does not create a new respondent dataset.
+
+The paper-mode aggregate contains 47 responses, of which 32 (68.1\%) select daily or weekly occurrence of KPI misinterpretation. The separate online set contains ten such responses among thirteen (76.9\%). These are self-reported frequency categories. The available instruments and source granularity differ, so they remain separate descriptions rather than a pooled 60-person treatment analysis. Questions about expected time or error reduction remain expectations.
+
+The original meeting log contains sixty episodes. Eleven baseline meetings average 60.0 minutes; the subsequent 49 average 37.49 minutes; the final seventeen average 34.12 minutes. These are descriptive workflow observations. A historical documentation-comparison summary and deterministic runtime records were also inspected. The checked participant-time and expert-rating recovery tables contain headers without completed data rows. This absence does not establish that the historical work never occurred; it prevents reconstructing task-level diagnostic outcomes from those particular tables. The evidence-fit supplement records these uses and exclusions without requesting further collection.
+
+\section{Results}
+\subsection{Counting identity and the exercised producer boundary}
+The archived change-failure-rate witness has four distinct deployments and one affected deployment. Its affected-deployment reference is $a/n=1/4=0.25$. Two incident--change relationships contribute two joined rows, and the inspected numerator yields $j/n=2/4=0.50$. Distinct incident identity and joined contribution are therefore different candidate explanations of the same displayed value.
+
+The recorded matched comparison changes only the second comment's issue number. In A, $i=1$ distinct incident produces $j=2$ joined contributions. In B, $i=2$ incidents still produce $j=2$ contributions. Both have $a=1$ affected deployment and $n=4$ total deployments. Both outputs remain 0.50, while both deployment-based references remain 0.25. An incident-count numerator would predict 0.25 for A and 0.50 for B; a joined-row numerator predicts 0.50 for both. The observed pair follows the latter prediction (Figure~\ref{fig:identity}). A repeats an original multilink baseline, and the two executions are not two new independent sampled cases.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/Figure_2_Matched_Identity_Join_Grain.pdf}
+\caption{Preserved incident-identity comparison on constructed Four Keys records. Only the second issue identifier changes; incidents increase from one to two, while joined contributions, affected deployments and total deployments remain two, one and four. Both outputs retain a $+25$ percentage-point difference from the deployment-based reference. Configurations A and B identify inputs and are unrelated to reference reviewers A and B. Matched A repeats an existing baseline. The record concerns the archived source-derived local SQL replay.}
+\label{fig:identity}
+\end{figure}
+
+Under this fixture mapping, if $m$ distinct causal change links all concern the same affected deployment among $n$ deployments, joined-row and affected-deployment fractions differ by $(m-1)/n$. This elementary relation describes the recorded mechanism; it is not presented as a new general theorem. The earlier project issue already identified counting concerns, and its merged change corrected the denominator to distinct deployments \citep{FourKeysIssue351,FourKeysPR352}. The retained witness reproduces the residual numerator behavior in the inspected revision and attributes priority for the historical concern to that project record.
+
+Restoration time has a different outcome. Direct injection supplies a 13:00 issue-opening timestamp and a 16:00 closure, giving three hours. The source incident-producing query supplies the linked deployment's 12:00 start, and the same panel returns four hours (Figure~\ref{fig:boundary}). The producing query preserves the failure-rate multiplicity but changes the restoration input. Thus one numerical difference persists and another is removed within the exercised source-derived boundary. This does not establish execution of the original event-ingestion service.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/Figure_3_Execution_Boundary_Comparison.pdf}
+\caption{Preserved producer/panel boundary comparison. The failure-rate witness remains at 50\% against the 25\% deployment reference, whereas using the source timestamp producer changes restoration time from three to four hours. This is the recorded local-engine replay of the selected producer and panel, not the full original deployed service.}
+\label{fig:boundary}
+\end{figure}
+
+The original thirteen-observation set contains three retained failure-rate differences associated with these mappings, one conditional lead-time difference and one isolated restoration difference. The conditional lead-time case removes a zero-duration observation; its reference depends on accepting that observation as a genuine eligible nonautomated change. Neither the five differences nor their repeated mechanisms are counted as five independent software defects.
+
+The four PVWatts output controls agree with their named reference bases. At annual generation of 17,520 kWh, a 10,000 W DC nameplate gives 20\%, while an 8,000 W AC nameplate gives 25\%; both outputs are zero for zero annual generation. Converting nameplate watts to kilowatts and using the matching named output is necessary for the comparison \citep{ref15}. These controls cover extracted assignments, not complete physical-simulation validation.
+
+\subsection{Native execution and reduced replay equivalence}
+The retained dbt comparison uses the pinned Jaffle Shop model snapshot \citep{source_dbt}. It contains 99 order-amount identities and 100 customer-count identities, for 199 comparisons. Of these, 161 agree and 38 differ. Every difference concerns a customer without orders: the complete left-join model reports \texttt{NULL} for \texttt{number\_of\_orders}, while the reduced scalar \texttt{COUNT} returns zero. This is repeated evidence of one reduction mechanism in one demonstration dataset. It does not establish 38 independent faults, and the comparison alone does not select which convention a separate business requirement should use.
+
+The DevLake website expression and pinned application panel provide another boundary on interpretation \citep{source_devlake_docs,source_devlake_app}. On the same two-PR/two-comment constructed records, the archived native MySQL outputs are 0.6667 for the website query and 1.0000 for the application panel expression. The panel divides by distinct pull-request identities; the website query divides by joined pull-request rows. A website-only replay therefore does not establish a defect in that application path. The native lower-middle median primitive also yields 180 minutes for durations 60,180,240,360, compared with the midpoint convention of 210. The supplied documentary odd-sample example does not itself settle the even-sample convention.
+
+The recorded Rill expression, evaluated in DuckDB 1.5.5, returns infinity \citep{source_rill} for a positive numerator and zero denominator, while the introduced \texttt{NULLIF} in its reduced SQLite expression returns \texttt{NULL}. This is an expression-level dialect difference; the full Rill service did not run. The Cube template record likewise covers its five-row producer \citep{source_cube} and count/sum expressions in DuckDB rather than a full semantic/compiler/API runtime. These existing records support the need to state exactly which original path was executed and what a reduction changed. They are not added to the 32-case financial reference-audit denominator.
+
+\subsection{Returned documentary references}
+The two forms cover all 32 financial cases without duplicate IDs. Reviewer A retains 21 unresolved references, and reviewer B retains twenty. Both retain uncertainty in twenty cases. Eleven cases have jointly supplied numerical point reconstructions; the remaining Riskfolio relative-drawdown case has a different reference resolution. Figure~\ref{fig:refs} displays these descriptive counts by project. The eleven point cases span five project families.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/Figure_4_Reference_Reconstruction.pdf}
+\caption{Classification of the two returned reference reconstructions for the frozen packets. Each row has four metric cases. Eleven cases have concordant point reconstructions, twenty are unresolved in both submissions, and one has different resolution. These are packet-specific descriptive counts; no precision estimate, project-wide documentation score or diagnostic-accuracy rate is implied.}
+\label{fig:refs}
+\end{figure}
+
+All eleven jointly supplied point values agree within their stated tolerances and match the already-recorded native observations (Table~\ref{tab:points}). The check is conditional on the submitted conventions and available evidence. It is not an 11/11 accuracy score for the entire 32-case cohort, an adjudicated gold set, or an estimate of a procedure's improvement. The native observations and reviewer reconstructions have separate origins.
+
+\begin{table}[htbp]
+\centering\footnotesize
+\caption{Native values in the eleven cases with concordant point reconstructions. Values are shown to sixteen significant digits; comparisons use full stored precision. Units/bases are case-specific. The last column is the supplied absolute tolerance, not a confidence interval. Full case IDs and original reference texts are in the supplement.}
+\label{tab:points}
+\begin{tabularx}{\linewidth}{@{}p{.14\linewidth}Yp{.21\linewidth}p{.19\linewidth}p{.065\linewidth}@{}}
+\toprule
+Project & Metric & Native value & Unit/basis & Tol.\\
+\midrule
+ffn & Total return & 0.01664025356576859 & Fraction, full window & $10^{-12}$ \\
+Riskfolio-Lib & Historical conditional value at risk & 0.02577419540437855 & Daily-return fraction & $10^{-12}$ \\
+Riskfolio-Lib & Mean absolute deviation & 0.007775907306900091 & Daily-return fraction & $10^{-12}$ \\
+Riskfolio-Lib & Historical value at risk & 0.01692420897718916 & Daily-return fraction & $10^{-12}$ \\
+PyPortfolioOpt & Annualized volatility & 0.2069445799907458 & Annualized fraction & $10^{-10}$ \\
+PyPortfolioOpt & Annualized expected return & 0.1953261239482399 & Annualized fraction & $10^{-10}$ \\
+PyPortfolioOpt & Annualized semideviation & 0.1377685876419084 & Annualized fraction & $10^{-10}$ \\
+skfolio & Annualized Sharpe ratio & 1.035253751364938 & Unitless ratio & $10^{-10}$ \\
+skfolio & Annualized standard deviation & 0.2801875068654335 & Annualized fraction & $10^{-10}$ \\
+skfolio & Annualized mean & 0.2900651675680295 & Annualized fraction & $10^{-10}$ \\
+empyrical-reloaded & Annual return & 0.2597853256439637 & Annualized fraction & $10^{-10}$ \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+For \texttt{RISKFOLIO\_03}, reviewer A retains uncertainty between the literal documented wealth-difference expression, approximately 0.307844690966720, and a peak-relative magnitude of approximately 0.243421052631579. Reviewer B selects the literal expression, approximately 0.3078446909667185. The recorded native output is approximately 0.2434210526315783. The record is retained as a reference-interpretation disagreement, not converted into a confirmed defect by selecting one reviewer after output inspection.
+
+The twenty jointly unresolved cases concern such matters as fraction versus percentage scaling, the denominator of a downside-risk statistic, sample versus population dispersion, initial-return handling, allocation normalization, missing-price treatment and horizon conventions. Conditional numerical alternatives in the notes are evidence of the unresolved choice, not additional independently established expected values. Executable examples and implementation files were withheld in the packets; the reported uncertainty is therefore not a prevalence estimate for the completeness of each project's entire public documentation.
+
+\section{Discussion}
+The source witnesses separate three questions. The first concerns program behavior: the incident producer and panel reveal which rows and timestamps are actually used. The second concerns interpretation of that behavior: deployment identities, joined contributions and named capacity bases determine the relevant comparison. The third concerns the sufficiency of the documentary reference itself: a reproducible scalar cannot select between alternative conventions left open by the available text.
+
+The identity comparison supplies a source-specific explanation rather than a new general debugging capability. Distinct incidents and joined contributions happen to coincide in one configuration; the matched baseline separates them. Restoring the producer has different consequences for two outputs because it changes one input while preserving the other output's multiplicity. These details make the case reusable for examining a conformance explanation without promoting a local witness into a broadly effective detector.
+
+The dbt and dialect records extend that distinction to replay reduction. Replacing a complete model with a scalar expression can change nullability, even if both calculations look like a customer order count. Introducing a denominator guard changes zero-denominator behavior. Executing a documentation query does not guarantee that the pinned application uses that same expression. These are observable differences between representations, not automatic judgments about the correct business value.
+
+The returned reference audit adds a second source of empirical information. The reviewers' eleven matching points show that particular packets support mutually compatible numerical reconstructions that also agree with the retained native outputs. The twenty shared uncertainties and one differing resolution identify where this packet set does not support one jointly specified expectation. Agreement on a number and agreement that the evidence is incomplete should remain different outcomes. Neither should be replaced by an unsupported universal correctness claim.
+
+Older research was reused according to its original construct. The archived survey records provide empirical context for reported interpretation problems; the meeting log characterizes a recorded workflow; deterministic runtimes establish historical software behavior. None measures the accuracy of an unrestricted provenance reviewer against a structured-contract reviewer. Keeping those distinctions explicit enables existing work to contribute without relabeling one experiment as another.
+
+The practical contribution is therefore the closed, inspectable audit record: versioned source witnesses, a documented interpretation history, native-versus-reduced output comparisons, and the original returned references with their numerical and unresolved outcomes. Unsupported claims of a novel general procedure or superior decision quality are removed. The case report can be evaluated on the traceability, reproducibility and interpretive value of what was actually recorded.
+
+\section{Limitations and reproducibility}
+The original source cases are purposefully selected constructed inputs, and their documentary reconciliation follows output inspection. The matched pair shares one baseline; the four photovoltaic observations share output assignments. The financial cohort is an adapted, narrow native-library population rather than a completed confirmatory SQL-debugging study. Projects reuse price histories and metric families, and common dependencies and repeated measures limit independence. No field prevalence, pooled accuracy or significance claim follows from the observation counts.
+
+The reference evidence is limited to the supplied frozen packets and the actual returned forms. The notes declare independent restricted-material review, but access was not independently instrumented. Initial per-case analytical times were not recorded, and final verification timestamps do not recover them. No third-party reference adjudication or timed P/C comparison is represented as completed. The unresolved and disputed cases remain in the report; no missing result was reconstructed to close a gate.
+
+The archived Four Keys execution uses a recorded SQL dialect adaptation and does not include the full original backend or event-ingestion service. PVWatts covers selected assignments. The later DevLake, Rill and Cube claims remain at the exact primitive/expression or producer boundary recorded above. The dbt comparison uses the repository's demonstration data; its 38 differences share one nullability mechanism. These boundaries describe the observations actually available for this paper.
+
+The supplementary package includes the original four returned reference files, their hashes, the case-by-case secondary comparison, project/commit identities, the documentary packets, retained native observation records, archived witness data, the source-audit and evidence-fit summaries, and the secondary-analysis scripts. A source locator identifies the larger pre-existing acquisition/replay archives. Those sources and the original C9 masters remain unchanged. The scripts operate on retained files and summaries; they do not initiate a new experiment. No method-effectiveness estimate is reported.
+
+\section{Conclusion}
+The existing record establishes a bounded result about KPI conformance. An archived Four Keys identity intervention follows joined contributions rather than distinct incidents, preserving a 50\% output against a 25\% deployment reference. Adding a timestamp producer instead resolves a three-hour versus four-hour restoration comparison. Native/reduced records show that nullability, numerical convention and document/application alignment can also change what an apparent replay establishes.
+
+Across the 32 financial reference packets, the two returned reconstructions supply eleven matching point references that agree with the recorded native outputs, jointly retain uncertainty in twenty cases, and leave one different interpretation unresolved. These outcomes separate observed execution, selected documentary meaning and the sufficiency of the available expectation. Existing surveys and meeting records contribute context under their original meanings. The completed result is a descriptive source-conformance and reference-sufficiency audit; comparative superiority of a diagnostic procedure is not claimed.
+
+\section*{Author contributions}
+Meshaal Obaid Mouawad directed the study and manuscript preparation and takes responsibility for the reported analysis.
+
+\section*{Data availability}
+The accompanying supplementary reanalysis package contains the reference records, case-level derived results, source identities, archived observations and evidence-fit documentation used in this paper. Larger pre-existing source/replay packages are identified by preserved locations and hashes. The preserved source identities identify the larger underlying acquisition and replay packages.
+
+\section*{Preparation statement}
+During preparation of this work, the author used Elsevier LeapSpace and other tools to support literature discovery, manuscript organization, language refinement, and consistency checking. The author takes responsibility for the content of the article.
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+\end{document}

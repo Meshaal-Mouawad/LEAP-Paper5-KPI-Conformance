@@ -1,0 +1,42 @@
+{
+  "quantstats": [
+    0,
+    4,
+    0
+  ],
+  "ffn": [
+    1,
+    3,
+    0
+  ],
+  "riskfolio": [
+    3,
+    0,
+    1
+  ],
+  "pyportfolioopt": [
+    3,
+    1,
+    0
+  ],
+  "skfolio": [
+    3,
+    1,
+    0
+  ],
+  "vectorbt": [
+    0,
+    4,
+    0
+  ],
+  "empyrical": [
+    1,
+    3,
+    0
+  ],
+  "finquant": [
+    0,
+    4,
+    0
+  ]
+}
