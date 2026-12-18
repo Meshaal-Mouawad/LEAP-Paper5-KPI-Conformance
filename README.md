@@ -1,20 +1,39 @@
-# LEAP Paper 5 — C29 (final verified)
+# LEAP Paper 5 — C37r17
 
-**Authoritative manuscript:** `manuscript/LEAP_Paper5_C29_Manuscript.pdf`
+## Official submitted version
 
-**Journal:** Automated Software Engineering (Springer Nature)
+**Title:** AI and Deterministic Decisions on Expected
+Numerical Software Test Results: A Literate
+Programming-Inspired Controlled Study of
+Ambiguous Calculation Rules
 
-**Selected call for papers:** Software Engineering for and with Trustworthy Large Language Models
+**Author:** Meshaal Mouawad
 
-- `latex/`: editable C29 Springer LaTeX source and figures.
-- `supplements/`: scientific supplements.
-- `evidence/`: the corrected C29 evidence and reproducibility package (includes prior-version records only for verification).
-- `LEAP_Paper5_C29_ASE_CFP_Cover_Letter.pdf`: journal cover letter.
+**Journal:** International Journal of Data Science
+and Analytics (IJDSA)
 
-**DOI1 — Core Replication Materials:** https://doi.org/10.7910/DVN/W2RJ51
+**Publisher:** Springer Nature
 
-**DOI2 — Supplementary Documentary-Condition Materials:** https://doi.org/10.7910/DVN/4Q8BFP
+**Submitted:** 18 December 2026
 
-32 original cases: 11 concordant points, 20 jointly unresolved, one different-resolution case.
+**Version:** C37r17
 
-The C29 manuscript is the only current manuscript identified at repository root.
+**Status:** Submitted
+
+## Current manuscript and supplementary materials
+
+[Final submitted scientific files](LEAP_Paper5_C37r17_IJDSA_Submitted/)
+
+## Research data
+
+Core replication dataset:
+https://doi.org/10.7910/DVN/W2RJ51
+
+Published companion dataset:
+https://github.com/Meshaal-Mouawad/LEAP-Paper5-KPI-Conformance/releases/tag/companion-v1.0.0
+
+## Version control
+
+C37r17 supersedes earlier manuscript versions.
+Historical evidence and published datasets remain preserved.
+Confidential submission documents are retained separately.
