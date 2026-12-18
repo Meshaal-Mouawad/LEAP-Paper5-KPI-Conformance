@@ -1,0 +1,9 @@
+condition_code,observed_meaning,case_count,interpretation_boundary
+ESTIMATOR_DIVISOR,The submitted forms record an unselected denominator or degrees-of-freedom convention.,7,Non-exclusive source-cited assessment notes; no cause established for original source documentation
+FORMULA_NAME_CONFLICT,The source metric name and printed mathematical expression support different interpretations in the recorded assessment notes.,1,Non-exclusive source-cited assessment notes; no cause established for original source documentation
+INPUT_PREPARATION,"The submitted forms record uncertainty over which returns, rows or missing-data preparation is applicable.",9,Non-exclusive source-cited assessment notes; no cause established for original source documentation
+LINKED_DEFINITION,A relevant linked or alternate metric definition was not included in the supplied extracts according to the original notes.,4,Non-exclusive source-cited assessment notes; no cause established for original source documentation
+PERIOD_BASIS,"The submitted forms record unresolved annualization, year-length, or rate/period unit alignment.",5,Non-exclusive source-cited assessment notes; no cause established for original source documentation
+PORTFOLIO_CONFIGURATION,"The submitted forms record unresolved portfolio allocation, weight normalization, or investment mapping.",4,Non-exclusive source-cited assessment notes; no cause established for original source documentation
+PRODUCER_DEFAULTS,"The submitted forms record unresolved data-producer, portfolio holding or order defaults.",4,Non-exclusive source-cited assessment notes; no cause established for original source documentation
+SCALE_SIGN,The submitted forms record unresolved numeric scaling or direction of the reported result.,7,Non-exclusive source-cited assessment notes; no cause established for original source documentation

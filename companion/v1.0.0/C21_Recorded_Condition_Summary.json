@@ -1,0 +1,32 @@
+{
+  "source_baseline": "C15 completed reference A and B forms; not modified",
+  "case_count": 32,
+  "outcomes": {
+    "BOTH_UNRESOLVED": 20,
+    "CONCORDANT_POINT": 11,
+    "DIFFERENT_RESOLUTION": 1
+  },
+  "nonconcordant_cases": 21,
+  "nonexclusive_reported_condition_counts": {
+    "ESTIMATOR_DIVISOR": 7,
+    "FORMULA_NAME_CONFLICT": 1,
+    "INPUT_PREPARATION": 9,
+    "LINKED_DEFINITION": 4,
+    "PERIOD_BASIS": 5,
+    "PORTFOLIO_CONFIGURATION": 4,
+    "PRODUCER_DEFAULTS": 4,
+    "SCALE_SIGN": 7
+  },
+  "source_spans_existing_count": 128,
+  "source_spans_missing": [],
+  "policy": "Tags summarize reported decisions in the completed forms; no inferred explanation of absent full-source documentation or assessor competence.",
+  "primary_input_hashes": {
+    "reference_A_completed.csv": "c0f8e6ddfb1beacb16ff9ed0cc897ed7f52f9c0518913e4a31f808cf261a8f18",
+    "reference_B_completed.csv": "5f269fcafc6897b42d4087bab5add271ad730c17fbd22e3489f0db5b3f85ddc6"
+  },
+  "status_definitions": {
+    "CONCORDANT_POINT": "both submissions supplied a numerical point within the smaller declared absolute tolerance",
+    "BOTH_UNRESOLVED": "both submissions explicitly withheld a unique point",
+    "DIFFERENT_RESOLUTION": "one withheld the point and the other supplied one"
+  }
+}
